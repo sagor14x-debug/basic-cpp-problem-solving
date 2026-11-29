@@ -1,4 +1,4 @@
-// Even number:
+// Even Number:
 
 // for loop:
 
