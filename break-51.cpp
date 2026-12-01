@@ -1,17 +1,12 @@
-// break:
-
-#include <stdio.h>
+#include<iostream>
 using namespace std;
 
-int main()
-{
-    for (int i = 1; i <= 10; i++)
-    {
-        if (i == 6)
-        {
-            break; // Exits the loop when i reaches 6
-        }
-        cout << i << '\n';
+int main() {
+for (int i = 1; i <= 10; i++) {
+    if (i == 6) {
+        return 0; // Exits the whole program when i reaches 6
     }
-    cout << "end\n";
+    cout << i << '\n';
+}
+cout << "end\n";
 }
